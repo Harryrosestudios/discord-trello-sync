@@ -1,0 +1,16 @@
+{
+  "discord": {
+    "forumChannelId": "1411504334373654589",
+    "serverId": "1120933619591020574"
+  },
+  "trello": {
+    "boardId": "68b3a07ff417fddd6f172bb7",
+    "listId": "68b3a6363617e35fb7092310"
+  },
+  "sync": {
+    "pollInterval": 30000,
+    "enableWebhooks": false,
+    "webhookPort": 3000,
+    "webhookUrl": ""
+  }
+}
